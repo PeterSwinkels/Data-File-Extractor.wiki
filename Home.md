@@ -1,0 +1,1 @@
+Specifically written to extract the files contained by Simcity 2000 for MS-DOS's files contained in the sc2000.dat file. The program expects a table of 8.3 filenames paired with a four byte offset. The end of the table is assumed to be at the first file in the table's offset.
